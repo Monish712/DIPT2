@@ -1,4 +1,6 @@
 # DIPT2# Image Capture and Video Processing Using OpenCV
+ **Name:** PAKANATI MONISH
+- **Register Number:** 212224240109
 
 ---
 
